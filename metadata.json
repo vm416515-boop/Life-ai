@@ -1,0 +1,9 @@
+{
+  "name": "LIFE AI - Universal Assistant",
+  "description": "A comprehensive AI personal assistant featuring voice control, bill management, doctor search, and resume generation using Gemini Live and Grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
